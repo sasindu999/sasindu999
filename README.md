@@ -114,7 +114,7 @@
 <br/>
 
 ```text
-[ Connection established. Stay curious. Stay secure. ]
+[ Stay curious. Stay secure. ]
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00FF41,50:001A0D,100:000000&section=footer" alt="footer" />
