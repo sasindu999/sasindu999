@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:000000,50:001A0D,100:00FF41&text=SASINDU%20MALEESHA%20%28CypherX3%29&fontColor=00FF41&fontSize=40&fontAlignY=40&desc=%5B%20Full%20Stack%20Dev%20%7C%20Security%20Explorer%20%5D&descColor=FFFFFF&descSize=16&descAlignY=62&animation=twinkling" alt="header" />
+<img src="./header.svg" alt="Sasindu Maleesha (CypherX3) - Full Stack Dev | Security Explorer" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=00FF41&background=00000000&center=true&vCenter=true&width=600&height=45&lines=%24+whoami+%3E+sasindu;%24+nmap+-sV+target.local;%24+sudo+apt+install+curiosity;%24+echo+%22Hack+the+planet%22;%24+building+secure+web+apps..." alt="typing" />
@@ -67,7 +67,13 @@
 ![Bash](https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=00FF41)
 ![Assembly](https://img.shields.io/badge/Assembly-000000?style=for-the-badge&logo=gnometerminal&logoColor=00FF41)
 ![Go](https://img.shields.io/badge/Go-000000?style=for-the-badge&logo=go&logoColor=00FF41)
-
+![Ruby](https://img.shields.io/badge/Ruby-000000?style=for-the-badge&logo=ruby&logoColor=00FF41)
+![Perl](https://img.shields.io/badge/Perl-000000?style=for-the-badge&logo=perl&logoColor=00FF41)
+![PowerShell](https://img.shields.io/badge/PowerShell-000000?style=for-the-badge&logo=powershell&logoColor=00FF41)
+![SQL](https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=mysql&logoColor=00FF41)
+![PHP](https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=00FF41)
+![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=00FF41)
+![Lua](https://img.shields.io/badge/Lua-000000?style=for-the-badge&logo=lua&logoColor=00FF41)
 
 </div>
 
